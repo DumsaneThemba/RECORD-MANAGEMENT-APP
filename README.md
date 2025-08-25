@@ -16,24 +16,26 @@
 <br />
 
 <p align="center">
-<img src="https://imgur.com/a/honPupR"/>
+<img src="https://i.imgur.com/9TpaDDh.jpeg"/>
 </p>
 <h2>Languages Used</h2>
 
-- <b>PowerShell:</b> Extract RDP failed logon logs from Windows Event Viewer 
-
+- <b>PowerApps HTML:</b> Extract modification of dashboard modification
+<p align="center">
+<img src="https://davidlozzi.com/wp-content/uploads/2018/02/powerapps-stylesheet.png"/>
+</p>
 <h2>Utilities Used</h2>
 
-- <b>ipgeolocation.io:</b> IP Address to Geolocation API
+- <b>NOTE:</b> Use the link to access powerApp
 
-<h2>Attacks from China coming in; Custom logs being output with geodata</h2>
+<h2>APPS ALLOWS YOU TO VIEW RECORD BEFORE ACTING IT, MICROSOFT POWERAPPS ALLOWS THAT</h2>
 
 <p align="center">
-<img src="https://imgur.com/FFKHgkK" height="185%" width="185%" alt="Image Analysis Dataflow"/>
+<img src="https://i.imgur.com/QJLnAHm.jpeg" height="85%" width="85%" alt="Image Analysis Dataflow"/>
 </p>
 
-<h2>World map of incoming attacks after 24 hours (built custom logs including geodata)</h2>
+<h2>4.Achieve/Hide Record:Selecting the button “edit/hide” in the record gallery will show you a pop-up screen that allows you to change the record status of the status to “Achieve” then click “update button “ if you than updating and a feedback pop-up screen will show click ”OK”. </h2>
 
 <p align="center">
-<img src="https://imgur.com/WhuLHUf" height="85%" width="85%" alt="Image Analysis Dataflow"/>
+<img src="https://i.imgur.com/64vSJ5i.jpeg" height="85%" width="85%" alt="Image Analysis Dataflow"/>
 </p>
