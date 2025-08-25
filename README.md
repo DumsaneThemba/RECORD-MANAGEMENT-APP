@@ -16,7 +16,7 @@
 <br />
 
 <p align="center">
-<img src="https://imgur.com/WhuLHUf"/>
+<img src="https://imgur.com/a/honPupR"/>
 </p>
 <h2>Languages Used</h2>
 
